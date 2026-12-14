@@ -1,1 +1,1870 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10090d">
+<title>Abegail D. Abejero | Portfolio</title>
+
+<style>
+/* =========================================
+   ABEGAIL D. ABEJERO - PERSONAL PORTFOLIO
+   EDIT COLORS, FONTS AND STYLES HERE
+========================================= */
+
+:root {
+    --bg: #10090d;
+    --bg2: #190e14;
+    --card: #21151c;
+    --burgundy: #8e2449;
+    --red: #c04c70;
+    --pink: #e68ba7;
+    --white: #fff4f7;
+    --muted: #b9a8b0;
+    --border: rgba(230,139,167,.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input {
+    font: inherit;
+}
+
+::selection {
+    background: var(--pink);
+    color: #170b11;
+}
+
+/* BACKGROUND DECORATION */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: rgba(142,36,73,.12);
+    filter: blur(120px);
+    border-radius: 50%;
+    top: 10%;
+    right: -200px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: rgba(192,76,112,.08);
+    filter: blur(120px);
+    border-radius: 50%;
+    bottom: 0;
+    left: -200px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* NAVIGATION */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(16,9,13,.92);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    height: 75px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 12px;
+    color: var(--muted);
+    transition: .3s;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--pink);
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* GENERAL SECTION */
+
+section {
+    padding: 105px 8%;
+    scroll-margin-top: 65px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.section-heading small {
+    color: var(--pink);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-top: 12px;
+}
+
+.section-heading h2 span {
+    color: var(--pink);
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* HOME */
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 130px;
+    position: relative;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 9px 17px;
+    border: 1px solid var(--border);
+    background: rgba(142,36,73,.12);
+    border-radius: 50px;
+    color: var(--pink);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--pink);
+    display: block;
+}
+
+.hero h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 20px 0;
+    color: #eac5d2;
+}
+
+.hero p {
+    max-width: 530px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 27px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+    cursor: pointer;
+    border: 1px solid var(--burgundy);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--burgundy), var(--red));
+    color: white;
+}
+
+.btn-outline {
+    color: var(--pink);
+    background: transparent;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(192,76,112,.25);
+}
+
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-frame {
+    width: min(350px, 85vw);
+    height: 420px;
+    border-radius: 180px 180px 25px 25px;
+    border: 2px solid var(--burgundy);
+    background: linear-gradient(145deg,#48202f,#170d13);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 60px rgba(142,36,73,.2);
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.profile-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    color: var(--pink);
+}
+
+.profile-placeholder .symbol {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.profile-placeholder p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 30px;
+    left: -30px;
+    background: #25141d;
+    border: 1px solid var(--border);
+    padding: 17px 22px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px #0005;
+}
+
+.floating-card strong {
+    color: var(--pink);
+    display: block;
+    font-size: 14px;
+}
+
+.floating-card small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.profile-upload {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.upload-label {
+    cursor: pointer;
+    color: var(--pink);
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+/* ABOUT */
+
+#about {
+    background: linear-gradient(180deg,transparent,rgba(65,22,40,.18),transparent);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-art {
+    min-height: 300px;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#3d1728,#1c1017);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 90px;
+    position: relative;
+}
+
+.about-art span {
+    position: absolute;
+    bottom: 25px;
+    font-size: 13px;
+    color: var(--pink);
+    letter-spacing: 3px;
+}
+
+.about-text h3 {
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.about-text h3 span {
+    color: var(--pink);
+}
+
+.about-text p {
+    color: var(--muted);
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.info-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.info-item small {
+    color: var(--pink);
+    display: block;
+    margin-bottom: 7px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.info-item strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    background: linear-gradient(145deg,#25151e,#180f14);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 30px;
+    transition: .35s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--pink);
+    box-shadow: 0 15px 40px rgba(142,36,73,.15);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* SKILLS */
+
+.skill-card {
+    text-align: center;
+}
+
+.skill-card .card-icon {
+    color: var(--pink);
+    font-size: 42px;
+}
+
+.skill-level {
+    height: 5px;
+    background: #3a2831;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.skill-level span {
+    display: block;
+    height: 100%;
+    width: 75%;
+    background: linear-gradient(90deg,var(--burgundy),var(--pink));
+    border-radius: 10px;
+}
+
+/* EXPERIENCE & EDUCATION */
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    border-left: 2px solid var(--burgundy);
+    padding-left: 35px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 27px;
+    border-radius: 12px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--pink);
+    left: -43px;
+    top: 30px;
+    box-shadow: 0 0 15px var(--pink);
+}
+
+.timeline-item small {
+    color: var(--pink);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.timeline-item h3 {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* PROJECTS */
+
+#projects {
+    background: rgba(55,17,34,.15);
+}
+
+.project-intro {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    margin: -25px 0 40px;
+    line-height: 1.8;
+}
+
+.project-group {
+    margin-bottom: 55px;
+}
+
+.project-group-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.project-group-title h3 {
+    font-size: 24px;
+}
+
+.project-group-title span {
+    background: rgba(142,36,73,.2);
+    border: 1px solid var(--border);
+    color: var(--pink);
+    padding: 6px 13px;
+    font-size: 11px;
+    border-radius: 30px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 190px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: linear-gradient(145deg,#39202c,#1a1016);
+    overflow: hidden;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--pink);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.gallery-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--pink);
+    gap: 10px;
+}
+
+.gallery-placeholder strong {
+    font-size: 30px;
+}
+
+.gallery-placeholder small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.gallery-item img:not([src=""]) {
+    /* Image visibility is controlled by JavaScript. */
+}
+
+.gallery-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.upload-btn {
+    display: inline-block;
+    padding: 11px 17px;
+    border: 1px solid var(--burgundy);
+    color: var(--pink);
+    background: rgba(142,36,73,.12);
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.upload-btn:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+.gallery-actions input {
+    display: none;
+}
+
+/* BIRTHDAY */
+
+.birthday-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 50px 30px;
+    border-radius: 25px;
+    background: linear-gradient(135deg,#351525,#170d13);
+    border: 1px solid var(--border);
+    text-align: center;
+}
+
+.birthday-card .cake {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.birthday-card h3 {
+    font-size: 35px;
+    color: var(--pink);
+    margin-bottom: 15px;
+}
+
+.birthday-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: .3s;
+}
+
+.contact-card:hover {
+    border-color: var(--pink);
+    transform: translateY(-5px);
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(142,36,73,.22);
+    color: var(--pink);
+    font-size: 23px;
+    border-radius: 12px;
+}
+
+.contact-card small {
+    color: var(--pink);
+    font-size: 11px;
+    display: block;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.contact-card strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 35px 8%;
+    text-align: center;
+    background: #0c070a;
+}
+
+footer h3 {
+    color: var(--pink);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.94);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 1px solid var(--pink);
+    border-radius: 8px;
+}
+
+.lightbox button {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 35px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BACK TO TOP */
+
+.top-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    background: var(--burgundy);
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    z-index: 500;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:1000px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero {
+        gap: 35px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media(max-width:760px) {
+    .navbar {
+        height: 65px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #160c12;
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid var(--border);
+        gap: 20px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 85px 6%;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        grid-row: 1;
+    }
+
+    .profile-frame {
+        height: 350px;
+    }
+
+    .floating-card {
+        left: -5px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-art {
+        min-height: 220px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .gallery-item {
+        height: 170px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:480px) {
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 145px;
+    }
+
+    .project-group-title h3 {
+        font-size: 20px;
+    }
+
+    .birthday-card h3 {
+        font-size: 27px;
+    }
+
+    .contact-card {
+        padding: 17px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ======================================
+     NAVIGATION
+====================================== -->
+
+<header>
+<nav class="navbar">
+    <a href="#home" class="logo">A<span>.</span>ABEJERO</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#birthday">Birthday</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- ======================================
+     HOME SECTION
+     EDIT YOUR NAME AND INTRODUCTION HERE
+====================================== -->
+
+<section id="home">
+<div class="container hero">
+
+    <div class="hero-content reveal">
+
+        <div class="hero-tag">✦ WELCOME TO MY PORTFOLIO ✦</div>
+
+        <h1>Hello, I'm <span>Abegail D.</span> Abejero.</h1>
+
+        <h3>Software & Web Developer</h3>
+
+        <p>
+            A creative and curious Computer Science student who loves
+            exploring technology, digital creativity, and discovering
+            new possibilities. I believe every great innovation starts
+            with a simple idea.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image reveal">
+
+        <div>
+            <div class="profile-frame">
+
+                <!-- PROFILE PHOTO: Upload your picture using the button below. -->
+
+                <img id="profileImage" alt="Abegail D. Abejero profile photo">
+
+                <div class="profile-placeholder" id="profilePlaceholder">
+                    <div class="symbol">♡</div>
+                    <h3>YOUR PHOTO HERE</h3>
+                    <p>Add your favorite portrait to personalize your portfolio.</p>
+                </div>
+
+            </div>
+
+            <div class="profile-upload">
+                <label class="upload-label" for="profileUpload">
+                    + Upload Profile Picture
+                </label>
+                <input type="file" id="profileUpload" accept="image/*" hidden>
+            </div>
+        </div>
+
+        <div class="floating-card">
+            <strong>Creative Mind ✦</strong>
+            <small>Dream • Design • Develop</small>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- ======================================
+     ABOUT ME
+====================================== -->
+
+<section id="about">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>GET TO KNOW ME</small>
+        <h2>About <span>Me</span></h2>
+        <p>A little introduction about who I am and what inspires me.</p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-art reveal">
+            ✿
+            <span>CREATIVITY • PASSION • PURPOSE</span>
+        </div>
+
+        <div class="about-text reveal">
+
+            <h3>I'm Abegail, a <span>Creative Thinker.</span></h3>
+
+            <p>
+                I am a first-year student at Mabini Colleges Inc.,
+                pursuing a Bachelor of Science in Computer Science.
+                I consider myself creative, curious, and eager to
+                learn new things.
+            </p>
+
+            <p>
+                I have skills in graphic design, organizing ideas,
+                problem-solving, communication, and teamwork.
+                I am interested in technology, digital creativity,
+                exploring new ideas, and discovering how things work.
+            </p>
+
+            <p>
+                I enjoy challenges that allow me to develop my abilities
+                and think beyond my limits. I believe that creativity
+                and technology can turn simple ideas into meaningful
+                innovations. I aspire to be someone who doesn't just
+                understand the digital world but contributes something
+                unique to it.
+            </p>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <small>Name</small>
+                    <strong>Abegail D. Abejero</strong>
+                </div>
+
+                <div class="info-item">
+                    <small>Course</small>
+                    <strong>BS Computer Science</strong>
+                </div>
+
+                <div class="info-item">
+                    <small>School</small>
+                    <strong>Mabini Colleges Inc.</strong>
+                </div>
+
+                <div class="info-item">
+                    <small>Interest</small>
+                    <strong>Technology & Design</strong>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ======================================
+     SKILLS
+====================================== -->
+
+<section id="skills">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>WHAT I CAN DO</small>
+        <h2>My <span>Skills</span></h2>
+        <p>My current abilities and areas of interest.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card skill-card reveal">
+            <div class="card-icon">🎨</div>
+            <h3>Graphic Designing</h3>
+            <p>
+                Creating attractive visual designs, layouts,
+                logos, and packaging concepts.
+            </p>
+            <div class="skill-level"><span></span></div>
+        </div>
+
+        <div class="card skill-card reveal">
+            <div class="card-icon">💡</div>
+            <h3>Creativity</h3>
+            <p>
+                Developing fresh concepts and transforming
+                simple ideas into meaningful designs.
+            </p>
+            <div class="skill-level"><span style="width:85%"></span></div>
+        </div>
+
+        <div class="card skill-card reveal">
+            <div class="card-icon">🧩</div>
+            <h3>Problem-Solving</h3>
+            <p>
+                Exploring solutions, analyzing situations,
+                and learning through challenges.
+            </p>
+            <div class="skill-level"><span style="width:75%"></span></div>
+        </div>
+
+        <div class="card skill-card reveal">
+            <div class="card-icon">📝</div>
+            <h3>Organizing Ideas</h3>
+            <p>
+                Arranging information and planning ideas
+                to create organized outputs.
+            </p>
+            <div class="skill-level"><span style="width:80%"></span></div>
+        </div>
+
+        <div class="card skill-card reveal">
+            <div class="card-icon">💬</div>
+            <h3>Communication</h3>
+            <p>
+                Sharing ideas, expressing thoughts,
+                and communicating with others.
+            </p>
+            <div class="skill-level"><span style="width:80%"></span></div>
+        </div>
+
+        <div class="card skill-card reveal">
+            <div class="card-icon">🤝</div>
+            <h3>Teamwork</h3>
+            <p>
+                Cooperating with others, contributing
+                ideas, and working toward shared goals.
+            </p>
+            <div class="skill-level"><span style="width:85%"></span></div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ======================================
+     EXPERIENCE
+====================================== -->
+
+<section id="experience">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>MY CREATIVE JOURNEY</small>
+        <h2>My <span>Experience</span></h2>
+        <p>Learning through creativity, planning, and design.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item reveal">
+            <small>DESIGN EXPERIENCE</small>
+            <h3>Logo and Packaging Design</h3>
+            <p>
+                Planned and designed a logo and packaging,
+                exploring visual concepts, colors, layouts,
+                and creative elements to develop an appealing
+                and organized design.
+            </p>
+        </div>
+
+        <div class="timeline-item reveal">
+            <small>PERSONAL DEVELOPMENT</small>
+            <h3>Continuous Learning</h3>
+            <p>
+                Developing my creative and technical abilities
+                through academic activities, personal projects,
+                and exploration of new digital tools.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ======================================
+     EDUCATION
+====================================== -->
+
+<section id="education">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>MY ACADEMIC BACKGROUND</small>
+        <h2>My <span>Education</span></h2>
+        <p>Building my foundation for the future.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item reveal">
+            <small>CURRENTLY ENROLLED</small>
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p>
+                <strong>Mabini Colleges Inc.</strong><br>
+                First Year College<br><br>
+                Currently exploring the world of computer science,
+                technology, digital innovation, and programming.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ======================================
+     PROJECTS
+     
+     HOW TO ADD PROJECT PHOTOS:
+     Each gallery has its own upload button.
+     Select multiple pictures at once.
+     Images are displayed in the browser.
+====================================== -->
+
+<section id="projects">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>MY CREATIVE COLLECTION</small>
+        <h2>My <span>Projects</span></h2>
+        <p>Academic activities, outputs, and creative projects.</p>
+    </div>
+
+    <p class="project-intro">
+        Explore my project collections below. You can upload
+        your actual project pictures using the upload buttons.
+    </p>
+
+    <!-- PREMID -->
+
+    <div class="project-group reveal">
+
+        <div class="project-group-title">
+            <h3>01. Premid</h3>
+            <span>PROJECT COLLECTION</span>
+        </div>
+
+        <p class="project-intro">
+            My preliminary academic outputs and activities.
+        </p>
+
+        <div class="gallery" id="premidA"></div>
+
+        <div class="gallery-actions">
+            <label class="upload-btn" for="premidUploadA">
+                + Upload Pictures 1–4
+            </label>
+            <input type="file" id="premidUploadA" accept="image/*" multiple>
+
+            <label class="upload-btn" for="premidUploadB">
+                + Upload Pictures 4–6
+            </label>
+            <input type="file" id="premidUploadB" accept="image/*" multiple>
+        </div>
+
+        <div class="gallery" id="premidB" style="margin-top:20px"></div>
+
+    </div>
+
+    <!-- MIDTERM -->
+
+    <div class="project-group reveal">
+
+        <div class="project-group-title">
+            <h3>02. Midterm</h3>
+            <span>PROJECT COLLECTION</span>
+        </div>
+
+        <p class="project-intro">
+            A collection of my midterm activities and outputs.
+        </p>
+
+        <div class="gallery" id="midtermA"></div>
+
+        <div class="gallery-actions">
+            <label class="upload-btn" for="midtermUploadA">
+                + Upload Pictures 1–4
+            </label>
+            <input type="file" id="midtermUploadA" accept="image/*" multiple>
+
+            <label class="upload-btn" for="midtermUploadB">
+                + Upload Pictures 4–6
+            </label>
+            <input type="file" id="midtermUploadB" accept="image/*" multiple>
+        </div>
+
+        <div class="gallery" id="midtermB" style="margin-top:20px"></div>
+
+    </div>
+
+    <!-- PRE-FINAL -->
+
+    <div class="project-group reveal">
+
+        <div class="project-group-title">
+            <h3>03. Pre-final</h3>
+            <span>PROJECT COLLECTION</span>
+        </div>
+
+        <p class="project-intro">
+            Selected activities and creative works from the pre-final period.
+        </p>
+
+        <div class="gallery" id="prefinalA"></div>
+
+        <div class="gallery-actions">
+            <label class="upload-btn" for="prefinalUploadA">
+                + Upload Pictures 1–2
+            </label>
+            <input type="file" id="prefinalUploadA" accept="image/*" multiple>
+
+            <label class="upload-btn" for="prefinalUploadB">
+                + Upload Pictures 3–5
+            </label>
+            <input type="file" id="prefinalUploadB" accept="image/*" multiple>
+        </div>
+
+        <div class="gallery" id="prefinalB" style="margin-top:20px"></div>
+
+    </div>
+
+    <!-- FINAL -->
+
+    <div class="project-group reveal">
+
+        <div class="project-group-title">
+            <h3>04. Final</h3>
+            <span>PROJECT COLLECTION</span>
+        </div>
+
+        <p class="project-intro">
+            My final academic outputs and completed activities.
+        </p>
+
+        <div class="gallery" id="finalA"></div>
+
+        <div class="gallery-actions">
+            <label class="upload-btn" for="finalUploadA">
+                + Upload Pictures 1–3
+            </label>
+            <input type="file" id="finalUploadA" accept="image/*" multiple>
+
+            <label class="upload-btn" for="finalUploadB">
+                + Upload Pictures 4–13
+            </label>
+            <input type="file" id="finalUploadB" accept="image/*" multiple>
+
+            <label class="upload-btn" for="finalUploadC">
+                + Upload Picture 14
+            </label>
+            <input type="file" id="finalUploadC" accept="image/*" multiple>
+        </div>
+
+        <div class="gallery" id="finalB" style="margin-top:20px"></div>
+
+        <div class="gallery" id="finalC" style="margin-top:20px"></div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- ======================================
+     BIRTHDAY
+====================================== -->
+
+<section id="birthday">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>A SPECIAL DAY</small>
+        <h2>My <span>Birthday</span></h2>
+    </div>
+
+    <div class="birthday-card reveal">
+        <div class="cake">🎂</div>
+        <h3>November 14, 2007</h3>
+        <p>
+            Another year of learning, growing, creating,
+            and discovering new possibilities.
+            Every year is another opportunity to become
+            a better version of myself.
+        </p>
+        <br>
+        <p style="color:var(--pink);font-weight:bold">
+            Dream Big. Stay Creative. Keep Growing. ♡
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- ======================================
+     EMAIL AND CONTACT
+====================================== -->
+
+<section id="contact">
+<div class="container">
+
+    <div class="section-heading reveal">
+        <small>LET'S CONNECT</small>
+        <h2>Get In <span>Touch</span></h2>
+        <p>Feel free to reach out and connect with me!</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <!-- EMAIL -->
+
+        <a href="mailto:abejero0523@gmail.com" class="contact-card reveal">
+            <div class="contact-icon">✉</div>
+            <div>
+                <small>Email Address</small>
+                <strong>abejero0523@gmail.com</strong>
+            </div>
+        </a>
+
+        <!-- PHONE -->
+
+        <a href="tel:09515283420" class="contact-card reveal">
+            <div class="contact-icon">☎</div>
+            <div>
+                <small>Contact Number</small>
+                <strong>09515283420</strong>
+            </div>
+        </a>
+
+        <!-- FACEBOOK -->
+
+        <a href="https://www.facebook.com/share/1EBuksfcVm/"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card reveal">
+            <div class="contact-icon">f</div>
+            <div>
+                <small>Facebook</small>
+                <strong>Visit My Facebook Profile ↗</strong>
+            </div>
+        </a>
+
+        <!-- ADDRESS -->
+
+        <div class="contact-card reveal">
+            <div class="contact-icon">⌖</div>
+            <div>
+                <small>Address</small>
+                <strong>Brgy. Gubat, Purok Bayabas, Daet, Camarines Norte</strong>
+            </div>
+        </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:45px" class="reveal">
+        <h3 style="color:var(--pink);margin-bottom:15px">
+            Have a project or idea in mind?
+        </h3>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:22px">
+            I'd love to connect, collaborate, and learn something new!
+        </p>
+        <a href="mailto:abejero0523@gmail.com"
+           class="btn btn-primary">Send Me an Email ↗</a>
+    </div>
+
+</div>
+</section>
+
+<!-- ======================================
+     FOOTER
+====================================== -->
+
+<footer>
+    <h3>Abegail D. Abejero ♡</h3>
+    <p>Software & Web Developer</p>
+    <p>Designed with creativity, passion, and purpose.</p>
+    <p>© <span id="year"></span> Abegail D. Abejero. All Rights Reserved.</p>
+</footer>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+    <button id="closeLightbox" aria-label="Close image">&times;</button>
+    <img id="lightboxImage" alt="Project preview">
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="Back to top">↑</button>
+
+<!-- ======================================
+     JAVASCRIPT
+     ALL WEBSITE INTERACTIONS
+====================================== -->
+
+<script>
+
+// ========================================
+// MOBILE NAVIGATION
+// ========================================
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+    menuBtn.textContent = navLinks.classList.contains("open") ? "×" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.textContent = "☰";
+    });
+});
+
+// ========================================
+// PROFILE PHOTO UPLOAD
+// ========================================
+
+document.getElementById("profileUpload").addEventListener("change", function(e) {
+    const file = e.target.files[0];
+
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+        alert("Please select an image file.");
+        return;
+    }
+
+    const reader = new FileReader();
+
+    reader.onload = function(event) {
+        const img = document.getElementById("profileImage");
+
+        img.src = event.target.result;
+        img.style.display = "block";
+
+        document.getElementById("profilePlaceholder").style.display = "none";
+    };
+
+    reader.readAsDataURL(file);
+});
+
+// ========================================
+// PROJECT GALLERY CREATOR
+// ========================================
+
+function createGallery(containerId, count, label) {
+
+    const container = document.getElementById(containerId);
+
+    for (let i = 1; i <= count; i++) {
+
+        const item = document.createElement("div");
+        item.className = "gallery-item";
+
+        const img = document.createElement("img");
+        img.alt = label + " - Picture " + i;
+
+        const placeholder = document.createElement("div");
+        placeholder.className = "gallery-placeholder";
+
+        placeholder.innerHTML = `
+            <strong>♡</strong>
+            <b>${label}</b>
+            <small>Picture ${i} • Add your image</small>
+        `;
+
+        item.appendChild(img);
+        item.appendChild(placeholder);
+
+        item.addEventListener("click", () => {
+            if (img.src && img.style.display !== "none") {
+                openLightbox(img.src);
+            }
+        });
+
+        container.appendChild(item);
+    }
+}
+
+// ========================================
+// PROJECT IMAGE GROUPS
+// Each group has its own upload control.
+// ========================================
+
+const galleries = [
+
+    {id:"premidA", count:4, label:"PREMID"},
+    {id:"premidB", count:3, label:"PREMID"},
+
+    {id:"midtermA", count:4, label:"MIDTERM"},
+    {id:"midtermB", count:3, label:"MIDTERM"},
+
+    {id:"prefinalA", count:2, label:"PRE-FINAL"},
+    {id:"prefinalB", count:3, label:"PRE-FINAL"},
+
+    {id:"finalA", count:3, label:"FINAL"},
+    {id:"finalB", count:10, label:"FINAL"},
+    {id:"finalC", count:1, label:"FINAL"}
+
+];
+
+galleries.forEach(gallery => {
+    createGallery(gallery.id, gallery.count, gallery.label);
+});
+
+// ========================================
+// MULTIPLE IMAGE UPLOAD
+// ========================================
+
+function setupGalleryUpload(inputId, galleryId) {
+
+    const input = document.getElementById(inputId);
+
+    input.addEventListener("change", function(e) {
+
+        const files = Array.from(e.target.files);
+        const container = document.getElementById(galleryId);
+
+        const items = Array.from(container.querySelectorAll(".gallery-item"));
+
+        const availableSlots = items.filter(item => {
+            const img = item.querySelector("img");
+            return img.style.display !== "block";
+        });
+
+        if (files.length > availableSlots.length) {
+            alert("This group has " + availableSlots.length +
+                  " available picture slots. Please select fewer images.");
+        }
+
+        files.forEach((file, index) => {
+
+            if (!file.type.startsWith("image/")) return;
+
+            const item = availableSlots[index];
+
+            if (!item) return;
+
+            const reader = new FileReader();
+
+            reader.onload = function(event) {
+
+                const img = item.querySelector("img");
+                const placeholder = item.querySelector(".gallery-placeholder");
+
+                img.src = event.target.result;
+                img.style.display = "block";
+
+                placeholder.style.display = "none";
+
+            };
+
+            reader.readAsDataURL(file);
+
+        });
+
+        // Allow selecting the same file again if necessary.
+        input.value = "";
+
+    });
+}
+
+// Connect every upload button to its gallery.
+
+setupGalleryUpload("premidUploadA","premidA");
+setupGalleryUpload("premidUploadB","premidB");
+
+setupGalleryUpload("midtermUploadA","midtermA");
+setupGalleryUpload("midtermUploadB","midtermB");
+
+setupGalleryUpload("prefinalUploadA","prefinalA");
+setupGalleryUpload("prefinalUploadB","prefinalB");
+
+setupGalleryUpload("finalUploadA","finalA");
+setupGalleryUpload("finalUploadB","finalB");
+setupGalleryUpload("finalUploadC","finalC");
+
+// ========================================
+// IMAGE LIGHTBOX
+// ========================================
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+
+function openLightbox(src) {
+    lightboxImage.src = src;
+    lightbox.style.display = "flex";
+}
+
+function closeLightbox() {
+    lightbox.style.display = "none";
+    lightboxImage.src = "";
+}
+
+document.getElementById("closeLightbox").addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", function(e) {
+    if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") closeLightbox();
+});
+
+// ========================================
+// SCROLL REVEAL ANIMATION
+// ========================================
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// ========================================
+// BACK TO TOP BUTTON
+// ========================================
+
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", () => {
+
+    topBtn.style.display = window.scrollY > 400 ? "block" : "none";
+
+});
+
+topBtn.addEventListener("click", () => {
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+});
+
+// ========================================
+// ACTIVE NAVIGATION LINK
+// ========================================
+
+const sections = document.querySelectorAll("section[id]");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 150;
+
+        if (window.scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+
+// ========================================
+// AUTOMATIC COPYRIGHT YEAR
+// ========================================
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
